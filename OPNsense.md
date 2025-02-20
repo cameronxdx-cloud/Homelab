@@ -18,4 +18,3 @@
 8. Enable Passthrough on ATT
 9. Remove ATT port from VLAN 10 
 10. Enable DHCP on OPNSense
-11. Enable
